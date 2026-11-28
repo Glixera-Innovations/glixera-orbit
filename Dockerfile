@@ -26,6 +26,6 @@ RUN --mount=type=cache,target=/usr/src/app/.next/cache \
 RUN chown -R node:node /usr/src/app
 USER node
 
-EXPOSE 3000
+EXPOSE 9001
 
 CMD ["pnpm", "run", "start"]
