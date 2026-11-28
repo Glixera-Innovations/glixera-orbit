@@ -28,4 +28,4 @@ USER node
 
 EXPOSE 9001
 
-CMD ["pnpm", "run", "start"]
+CMD ["pnpm", "run", "start", "-p 9001"]
