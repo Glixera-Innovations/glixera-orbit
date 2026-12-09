@@ -29,7 +29,7 @@ COPY --chmod=755 docker-entrypoint.sh /usr/local/bin/docker-entrypoint.sh
 
 USER node
 
-EXPOSE 3000
+EXPOSE 8711
 
 ENTRYPOINT ["docker-entrypoint.sh"]
-CMD ["pnpm", "run", "start"]
+CMD ["pnpm", "run", "start", "-p 8711"]
